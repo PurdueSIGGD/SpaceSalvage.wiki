@@ -1,1 +1,1 @@
-Welcome to the NewSpaceGame wiki!
+Welcome to the NewSpaceGame wiki!  This will be your reference for the various aspects of the game, such as art, sound, and programming tasks.
